@@ -14,3 +14,6 @@ class servico(models.Model):
 
     def __str__(self):
         return f"{self.titulo} - R${self.preco}"
+
+
+Servico = servico
